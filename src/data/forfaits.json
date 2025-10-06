@@ -1,0 +1,74 @@
+{
+  "forfaits": [
+    {
+      "id": 1,
+      "nom": "Séjour à Paris",
+      "description": "Visite culturelle, musées et croisière sur la Seine.",
+      "prix": 1299,
+      "categorie": "Culture"
+    },
+    {
+      "id": 2,
+      "nom": "Soleil à Cancún",
+      "description": "7 jours tout inclus sur la plage,pour des vacances inoubliables.",
+      "prix": 999,
+      "categorie": "Plage"
+    },
+    {
+      "id": 3,
+      "nom": "Aventure au Costa Rica",
+      "description": "Randonnées, tyroliennes et découverte de la jungle.",
+      "prix": 1599,
+      "categorie": "Aventure"
+    },
+    {
+      "id": 4,
+      "nom": "Séjour à Rome",
+      "description": "Visite des monuments historiques et gastronomie italienne.",
+      "prix": 1199,
+      "categorie": "Culture"
+    },
+    {
+      "id": 5,
+      "nom": "Plage à Bali",
+      "description": "Séjour détente et surf sur les plages paradisiaques.",
+      "prix": 1399,
+      "categorie": "Plage"
+    },
+    {
+      "id": 6,
+      "nom": "Safari en Afrique du Sud",
+      "description": "Observation des animaux sauvages dans leur habitat naturel.",
+      "prix": 2499,
+      "categorie": "Aventure"
+    },
+    {
+      "id": 7,
+      "nom": "Croisière en Méditerranée",
+      "description": "Découverte des îles et villes côtières en bateau.",
+      "prix": 1799,
+      "categorie": "Croisière"
+    },
+    {
+      "id": 8,
+      "nom": "Séjour à Tokyo",
+      "description": "Découverte culturelle et shopping moderne.",
+      "prix": 1899,
+      "categorie": "Culture"
+    },
+    {
+      "id": 9,
+      "nom": "Randonnée dans les Alpes",
+      "description": "Excursions en montagne avec guide expérimenté.",
+      "prix": 1099,
+      "categorie": "Aventure"
+    },
+    {
+      "id": 10,
+      "nom": "Plage à Hawaï",
+      "description": "Relaxation et activités nautiques dans les îles paradisiaques.",
+      "prix": 1599,
+      "categorie": "Plage"
+    }
+  ]
+}
